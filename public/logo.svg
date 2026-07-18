@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8A44D"/>
+      <stop offset="40%" stop-color="#E8C860"/>
+      <stop offset="60%" stop-color="#F0D878"/>
+      <stop offset="100%" stop-color="#B8943D"/>
+    </linearGradient>
+    <linearGradient id="gold-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E8C860" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#F0D878" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#E8C860" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="300" y="95" font-family="'Alexandria', 'Noto Naskh Arabic', 'Traditional Arabic', serif" font-size="82" font-weight="500" fill="#921937" text-anchor="middle" dominant-baseline="middle" letter-spacing="20">شال</text>
+  <line x1="140" y1="125" x2="460" y2="125" stroke="url(#gold-line)" stroke-width="2"/>
+  <text x="300" y="155" font-family="'Inter', 'Segoe UI', sans-serif" font-size="20" font-weight="400" fill="url(#gold-grad)" text-anchor="middle" dominant-baseline="middle" letter-spacing="22">SHAL</text>
+</svg>

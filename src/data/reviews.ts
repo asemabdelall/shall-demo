@@ -1,0 +1,58 @@
+import { Review } from '@/types'
+
+export const reviews: Review[] = [
+  {
+    id: 'rev-1',
+    productId: 'prod-1',
+    userName: 'عبدالله العتيبي',
+    rating: 5,
+    title: 'جودة استثنائية',
+    content: 'بشت رائع جداً، الخامة ناعمة واللون مثل الصورة تماماً. أنصح به بشدة.',
+    date: '2025-12-15',
+  },
+  {
+    id: 'rev-2',
+    productId: 'prod-1',
+    userName: 'سالم المطيري',
+    rating: 5,
+    title: 'فاخر وأنيق',
+    content: 'أفضل بشت اشتريته. التطريز يدوي ومتقن جداً. يستحق كل ريال.',
+    date: '2025-11-28',
+  },
+  {
+    id: 'rev-3',
+    productId: 'prod-2',
+    userName: 'خالد الرشيد',
+    rating: 4,
+    title: 'جميل ولكن',
+    content: 'الشال جميل جداً والحرير ناعم، لكن اللون أفتح قليلاً من الصورة.',
+    date: '2025-10-20',
+  },
+  {
+    id: 'rev-4',
+    productId: 'prod-3',
+    userName: 'محمد الصباح',
+    rating: 5,
+    title: 'تحفة فنية',
+    content: 'التطريز اليدوي رائع جداً. هدية ممتازة للأهل والأصدقاء.',
+    date: '2025-09-14',
+  },
+  {
+    id: 'rev-5',
+    productId: 'prod-5',
+    userName: 'فهد العنزي',
+    rating: 5,
+    title: 'أناقة خليجية',
+    content: 'مشلح شتوي دافئ وأنيق. يناسب جميع المناسبات.',
+    date: '2025-08-22',
+  },
+  {
+    id: 'rev-6',
+    productId: 'prod-7',
+    userName: 'بدر الغانم',
+    rating: 4,
+    title: 'منتج ممتاز',
+    content: 'الجودة عالية والتوصيل سريع. سأطلب المزيد.',
+    date: '2025-07-10',
+  },
+]
